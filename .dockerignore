@@ -1,0 +1,43 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Build artifacts
+/public/build
+/public/hot
+
+# Environment files
+.env
+.env.*
+!.env.production
+
+# Development files
+/.git
+/.github
+/.vscode
+/.idea
+*.log
+.DS_Store
+Thumbs.db
+
+# Testing
+/tests
+/phpunit.xml
+/.phpunit.cache
+.phpunit.result.cache
+
+# Documentation
+/README.md
+/DEPLOYMENT.md
+/*.md
+
+# Note: composer.lock is NOT excluded because it's needed for reproducible builds
+
+# Storage (will be mounted as volume)
+/storage
+/database/database.sqlite
+/database/*.sqlite
+
+# Cache
+/bootstrap/cache/*
+/.phpactor.json

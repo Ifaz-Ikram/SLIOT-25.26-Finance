@@ -1,0 +1,104 @@
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+  font-family: "Roboto", sans-serif;
+}
+
+/* AOS Animation Styles */
+[data-aos] {
+  pointer-events: auto;
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: var(--surface-2);
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: var(--hex-222222);
+  border-radius: 3px;
+}
+
+/* Glow text utility */
+
+/* Sidebar accent line glow */
+
+/* Tech grid background pattern */
+.tech-grid-bg {
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMCwgMjQwLDI1NSwgMC4wNSkiLz48L3N2Zz4=");
+}
+
+/* Shared typography scale */
+:root {
+  --type-size-page-title: 1.5rem;
+  --type-size-subtitle: 0.875rem;
+  --type-size-section-title: 1rem;
+  --type-size-card-title: 0.875rem;
+  --type-size-overline: 0.75rem;
+  --type-size-table-header: 0.75rem;
+  --type-overline-tracking: 0.08em;
+  --type-table-header-tracking: 0.1em;
+}
+
+/* Page header typography */
+.ui-title {
+  font-size: var(--type-size-page-title);
+  line-height: 1.2;
+}
+
+.ui-subtitle {
+  font-size: var(--type-size-subtitle);
+  line-height: 1.5;
+}
+
+/* Section-level headings */
+.data-table-title,
+.shared-card-title,
+.table-members-modal-title,
+.form-profile-edit-block-title {
+  font-size: var(--type-size-section-title);
+  line-height: 1.35;
+}
+
+/* Card/subsection headings */
+.ui-guide-title,
+.ui-proof-title,
+.form-guide-title,
+.form-guide-title-edit,
+.form-record-item-title,
+.shared-detail-table-title,
+.form-payout-ledger-title,
+.form-payout-queue-title,
+.form-payout-form-title {
+  font-size: var(--type-size-card-title);
+  line-height: 1.4;
+}
+
+/* Overline/label typography */
+.input-label,
+.form-record-field-label,
+.form-inline-label,
+.form-meta-title,
+.total-label {
+  font-size: var(--type-size-overline);
+  letter-spacing: var(--type-overline-tracking);
+}
+
+/* Table header typography */
+.data-table-th,
+.shared-detail-th,
+.shared-allocation-th,
+.shared-detail-th--compact,
+.form-payout-th,
+.shared-matrix__th,
+.table-members .table-members-table th,
+.table-parties-summary-table th,
+.table-parties .records-table th {
+  font-size: var(--type-size-table-header);
+  line-height: 1.25;
+  letter-spacing: var(--type-table-header-tracking);
+}

@@ -1,0 +1,15 @@
+@layer components {
+/* App shell */
+  .app-shell {
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--surface-0);
+    color: var(--text-primary);
+  }
+
+  .app-shell ::selection {
+    background-color: var(--brand-primary);
+    color: var(--hex-000000);
+  }
+}
